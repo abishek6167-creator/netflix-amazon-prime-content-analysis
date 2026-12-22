@@ -50,14 +50,25 @@ Fields include title, director, cast, country, date added, rating, duration and 
 | Slicer | Filter by Movie or TV Show |
 
 ## Dashboards
+### overview
+
+<img width="918" height="535" alt="Screenshot 2026-12-22 132803" src="https://github.com/user-attachments/assets/c0195608-4d0c-4592-8edc-ae5acb7fd14e" />
+
 
 ### Netflix Analysis
 
-![Netflix analysis dashboard](screenshots/netflix-analysis.png)
+<img width="905" height="535" alt="Screenshot 2026-12-22 132827" src="https://github.com/user-attachments/assets/520cb1c7-8225-49d4-9059-b9f65ebca2a0" />
+
 
 ### Amazon Prime Video Analysis
 
-![Amazon Prime Video analysis dashboard](screenshots/prime-video-analysis.png)
+<img width="919" height="541" alt="Screenshot 2026-12-22 132845" src="https://github.com/user-attachments/assets/1c858c22-75a4-455b-a8e8-2ee40761e971" />
+
+
+### netflix , amazon prime combined analysis
+
+<img width="907" height="529" alt="Screenshot 2026-12-22 132903" src="https://github.com/user-attachments/assets/a073cc5e-2c34-4149-9845-3567a1366270" />
+
 
 ## Platform Comparison
 
