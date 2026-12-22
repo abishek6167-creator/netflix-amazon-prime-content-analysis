@@ -1,4 +1,4 @@
-# Netflix vs Amazon Prime Video: Power BI Dashboard
+# Netflix and Amazon Prime Video: Power BI Dashboard
 
 A Power BI project comparing the content libraries of Netflix and Amazon Prime Video by content type, genre, rating and release year.
 
