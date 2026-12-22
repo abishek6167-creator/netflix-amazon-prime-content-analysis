@@ -72,7 +72,7 @@ Fields include title, director, cast, country, date added, rating, duration and 
 
 ## Platform Comparison
 
-![Platform comparison table](screenshots/platform-comparison.png)
+
 
 | Measure | Netflix | Prime Video |
 |---|---|---|
