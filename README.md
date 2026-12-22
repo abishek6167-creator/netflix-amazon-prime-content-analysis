@@ -21,7 +21,7 @@ A Power BI project comparing the content libraries of Netflix and Amazon Prime V
 | Name | ABISHEK B |
 | Training Organization | `<organization name>` |
 | Course | `<course name>` |
-| Project Name | Netflix vs Amazon Prime Video Power BI Dashboard |
+| Project Name | Netflix and Amazon Prime Video Power BI Dashboard |
 
 ## Objective
 
