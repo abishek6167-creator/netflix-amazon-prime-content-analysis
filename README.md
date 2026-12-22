@@ -19,8 +19,8 @@ A Power BI project comparing the content libraries of Netflix and Amazon Prime V
 |---|---|
 | Student Code | AF05362852 |
 | Name | ABISHEK B |
-| Training Organization | anudip foundation |
-| Course | data and business analytics |
+| Training Organization | Anudip foundation |
+| Course | Data and business analytics |
 | Project Name | Netflix and Amazon Prime Video Power BI Dashboard |
 
 ## Objective
